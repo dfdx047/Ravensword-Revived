@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # Starts the game on the Odin3 and prints the relevant logcat lines after N seconds (default 20).
 A=(adb)  # set ANDROID_SERIAL to pick a device
 PKG=com.crescentmoongames.ravensword2

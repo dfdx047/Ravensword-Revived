@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # Builds the parts of the mod that are compiled code, into prebuilt/ (what the release zip ships):
 #   prebuilt/arm64-v8a/   the ARM32-on-ARM64 bridge (libunity.so) and two empty stand-in libraries
 #   prebuilt/RavenMod.dll the in-game settings, controls and translation code

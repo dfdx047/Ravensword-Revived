@@ -156,6 +156,10 @@ scripts/build.sh            # ou: scripts/build.sh --dev para uma versão depur�
 - Trocar o tipo de sombra (Nenhuma, Simples, Projetadas) só vale ao entrar em outra área.
 - **Só o Odin 3 foi testado.**
 
+## Como dar crédito
+
+Se você fizer fork, redistribuir ou reutilizar código escrito por **DFD (dfdx047)** neste repositório, mantenha [LICENSE](LICENSE), [NOTICE](NOTICE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) e os cabeçalhos de copyright/SPDX nos arquivos de autoria de **DFD (dfdx047)** (termo adicional da **Seção 7(b)** da GPLv3 apenas para a parte de DFD (dfdx047) — veja [NOTICE](NOTICE)), creditando **DFD (dfdx047)** ([https://github.com/dfdx047/Ravensword-Revived](https://github.com/dfdx047/Ravensword-Revived)) junto aos projetos de terceiros.
+
 ## Créditos
 
 - **Crescent Moon Games**, pelo Ravensword: Shadowlands.

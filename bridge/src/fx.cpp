@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Remaster pipeline. The game believes it draws to the window; while the 3D world is drawn, the
 // window is replaced by a supersampled HDR target. When the managed mod reports that the world
 // camera has finished, that image goes through ambient occlusion, screen-space sun shadows, bloom,

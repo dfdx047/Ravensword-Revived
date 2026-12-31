@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // In-game settings for the Ravensword mod: every graphics option lives here and is saved with
 // PlayerPrefs. The patched game reads the public static fields of ModCfg instead of its constants.
 // Hooks are added by scripts/patch_assemblies (SimpleGUI, InputHandler, LogoInit).

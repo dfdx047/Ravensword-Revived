@@ -161,6 +161,10 @@ scripts/build.sh            # o: scripts/build.sh --dev para una versión depura
 - Cambiar el tipo de sombra (ninguna, simple, proyectadas) se aplica al entrar en otra zona.
 - **Solo se ha probado en la Odin 3.**
 
+## Cómo dar crédito
+
+Si haces fork, redistribuyes o reutilizas código escrito por **DFD (dfdx047)** en este repositorio, conserva [LICENSE](LICENSE), [NOTICE](NOTICE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) y los encabezados de copyright/SPDX en los archivos de autoría de **DFD (dfdx047)** (término adicional de la **Sección 7(b)** de la GPLv3 solo para la parte de DFD (dfdx047) — consulta [NOTICE](NOTICE)), acreditando a **DFD (dfdx047)** ([https://github.com/dfdx047/Ravensword-Revived](https://github.com/dfdx047/Ravensword-Revived)) junto con los proyectos de terceros.
+
 ## Créditos
 
 - **Crescent Moon Games**, por Ravensword: Shadowlands.

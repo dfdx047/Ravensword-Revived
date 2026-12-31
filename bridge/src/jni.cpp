@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // JNI in both directions. Guests see 32-bit handles for objects and IDs; Java sees host
 // trampolines for natives registered by the guest.
 #include <unordered_map>

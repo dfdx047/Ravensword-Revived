@@ -1,0 +1,34 @@
+Ravensword Revived
+Copyright (c) 2026 DFD (dfdx047)
+Repository: https://github.com/dfdx047/Ravensword-Revived
+
+Ravensword Revived is licensed under the GNU General Public License v3.0
+(GPL-3.0-only; see LICENSE).
+
+================================================================================
+Additional Terms under GPLv3 Section 7(b) (DFD (dfdx047) contributions only)
+================================================================================
+
+Pursuant to Section 7(b) of the GNU General Public License version 3, the
+following additional requirement applies ONLY to the code and scripts authored
+by DFD (dfdx047) in this repository:
+
+  Redistributions and modified versions must preserve reasonable legal notices
+  and author attributions for DFD (dfdx047), including copyright/SPDX headers
+  in the source files authored by DFD (dfdx047) and attribution in any About or
+  credits display if distributed with a user interface.
+
+This Section 7(b) requirement applies strictly to DFD (dfdx047)'s own original
+contributions and does NOT add restrictions to, nor alter the licenses of, any
+third-party components.
+
+================================================================================
+Third-Party Notices
+================================================================================
+
+See THIRD_PARTY_NOTICES.md and the `licenses/` directory for full license texts
+and attributions for dynarmic (0BSD), mcl (MIT), oaknut (MIT), {fmt} (MIT),
+robin-map (MIT), Boost (BSL-1.0), Mono.Cecil (MIT), .NET runtime (MIT),
+UnityPy (MIT), and fontTools (MIT).
+
+No copyrighted game assets from Ravensword: Shadowlands are included.

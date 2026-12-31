@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # Real frame pacing of the game's surface over N seconds (default 8), from SurfaceFlinger.
 A=(adb)  # set ANDROID_SERIAL to pick a device
 L=$("${A[@]}" shell dumpsys SurfaceFlinger --list | grep -m1 -oE 'SurfaceView\[com\.crescentmoongames\.ravensword2[^]]*\]\(BLAST\)#[0-9]+')
