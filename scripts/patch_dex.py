@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 """Force a 32-bit color surface in classes.dex.
 
 Usage: patch_dex.py <in classes.dex> <out classes.dex>

@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Shared declarations for the ARM32-on-ARM64 bridge.
 // Guest memory is identity mapped below 4 GB, so a guest pointer is a valid host pointer.
 #pragma once

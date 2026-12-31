@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 """Keeps the translation without shipping the game's own English text.
 
   lang_hash.py pack   <pt-BR.json> <original.apk> <pt-BR.hashed.json>

@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Ravensword: Shadowlands - IL patches for the Mono assemblies (Unity 4.1.2).
 // Usage: PatchAssemblies <originalManagedDir> <outputDir> <RavenMod.dll> <words.txt>
 // The translation dictionary (words.txt, rebuilt from the user's APK) is written into a copy of

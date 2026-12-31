@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Minimal ELF32 ARM loader for the guest libraries. Resolution order: loaded guest
 // libraries first (libunity imports mono_* from libmono), then the HLE table.
 #include <elf.h>

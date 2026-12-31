@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // HLE libc/libm/liblog/libz for 2013-era 32-bit bionic guests. Anything whose in-memory layout
 // differs between 32 and 64 bits is marshalled by hand; the rest uses the thunk<> template.
 #include <arpa/inet.h>

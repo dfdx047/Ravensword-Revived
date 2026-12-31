@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // One entry per native method registered by the guest. Each loads its slot and jumps to the
 // common code, which saves the arm64 argument registers and calls bridge_native_dispatch.
     .text

@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # Development build from source: compiles prebuilt/ and patches the APK with it.
 #   scripts/build.sh [--apk PATH] [--name NAME] [--default-aa N] [--dev]
 # --apk: the original 1.26 APK (default original/ravensword-1.26-original.apk).

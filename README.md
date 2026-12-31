@@ -155,6 +155,10 @@ scripts/build.sh            # or: scripts/build.sh --dev for a debuggable build
 - Changing the shadow type (None, Simple, Projected) applies when you enter another area.
 - **Only the Odin 3 has been tested.**
 
+## How to Credit
+
+If you fork, redistribute, or reuse code authored by **DFD (dfdx047)** from this repository, keep [LICENSE](LICENSE), [NOTICE](NOTICE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and the copyright/SPDX headers in files authored by **DFD (dfdx047)** (GPLv3 **Section 7(b)** additional term for DFD (dfdx047)'s part only — see [NOTICE](NOTICE)), crediting **DFD (dfdx047)** ([https://github.com/dfdx047/Ravensword-Revived](https://github.com/dfdx047/Ravensword-Revived)) alongside all third-party projects.
+
 ## Credits
 
 - **Crescent Moon Games**, for Ravensword: Shadowlands.

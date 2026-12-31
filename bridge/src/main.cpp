@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Entry point: this library replaces libunity.so inside the APK. It starts the emulator, loads
 // the game's original 32-bit libmono and libunity and forwards JNI_OnLoad to them.
 #include <dlfcn.h>
